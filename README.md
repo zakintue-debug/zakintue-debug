@@ -1,6 +1,6 @@
-# Zaki Khan | Data analyst
+# Zaki Khan | AI Engineer
 
-Based in Nottingham, UK. I’m seeking Junior Data Analyst, Reporting Analyst, Junior MI Analyst, Junior BI Analyst and Information Analyst roles.
+Based in Nottingham, UK. I'm seeking Graduate AI Engineer, Machine Learning Engineer and Associate AI Engineer roles.
 
 ## Selected analytics projects
 
@@ -14,6 +14,6 @@ Based in Nottingham, UK. I’m seeking Junior Data Analyst, Reporting Analyst, J
 
 As a Data Analyst Intern at Devsinc, I worked with financial services and healthcare data. My work included cleaning, ETL, preparation and analysis using SQL, Python, Microsoft Excel and Power BI.
 
-I completed my MSc Artificial Intelligence at Nottingham Trent University in 2026 with Distinction. I also hold a BSc in Information Technology from International Islamic University Islamabad.
+I completed my MSc Artificial Intelligence at Nottingham Trent University, completed 2026. I also hold a BSc in Information Technology from International Islamic University Islamabad.
 
 [LinkedIn](https://www.linkedin.com/in/zakintu/) · [GitHub profile](https://github.com/zakintue-debug)
